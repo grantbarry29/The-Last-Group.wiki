@@ -1,4 +1,4 @@
-## 1. [Getting Started](wiki/Getting Started)
+## 1. [Getting Started](wiki/Getting-Started)
 
 ## 2. Model and Engine
 
