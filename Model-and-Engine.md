@@ -7,7 +7,7 @@
 ### Vehicle info handler
 <p>Vehicle info handler makes calls given the vehicle id returned from convolutional neural network. The vehicle info handler will make calls to the Ebay API in order to retrieve vehicle price vehicle ID and to the Vehicle Specification DB to retrieve vehicle specs given a vehicle id. It will return this info back to the front end. </p>
 
-### Ebay API
+### CarsXE API (eBay API)
 <p>CarsXE API will be used primarily for vehicle pricing (whether used or new). Our engine will make calls to the CarsXE API given the name of a vehicle in order to find estimations on price of a similar vehicle. Estimations may be broad due to mileage variance in used cars. </p>
 
 ### Vehicle Specification DB
