@@ -1,5 +1,7 @@
 # CarsXE API 
-This API helps lookup all kinds of information about vehicles, but the 3 main reason we will be using it are to:
+We will primarily be using CarsXE API to get our vehicle information. If it is not sufficient on its own, we may consult the eBay API.  
+
+The CarsXE API helps lookup all kinds of information about vehicles, but the 3 main reason we will be using it are to:
 * Use image recognition to find list of possible cars and their brands, models, and years
 * Find VIN number given license plate number and state
 * Find average market value of car given VIN number
