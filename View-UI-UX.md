@@ -34,9 +34,9 @@
 [Github Link](https://github.com/grantbarry29/The-Last-Group/blob/main/lab1/kotlinChatter/app/src/main/res/layout/final_screen.xml)
 <br>
 <ul>
-<li> </li>
-<li>  </li>
-<li>  </li>
+<li> Two separate buttons to go back in one click to either home page or camera page (usability testing suggestion) </li>
+<li> Vehicle name and image included to compare with previously taken image </li>
+<li> Vehicle information presented clearly under the image of the selected vehicle </li>
 </ul>
 <br> <br>
 
