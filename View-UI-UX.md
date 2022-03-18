@@ -12,7 +12,7 @@
 <ul>
 <li> Home page for navigation to camera or camera roll </li>
 <li> App name large and visible </li>
-<li> Easy to understand purpose of the page </li>
+<li> Two large buttons so that it is easy to understand purpose of the page </li>
 </ul>
 <br> <br>
 
@@ -21,10 +21,22 @@
 <br>
 [Github Link](https://github.com/grantbarry29/The-Last-Group/blob/main/lab1/kotlinChatter/app/src/main/res/layout/car_list.xml)
 <br>
+<ul>
+<li> Vehicle suggestions listed in order of predicted accuracy </li>
+<li> Picture that was taken shown above to help users with comparisons (usability testing suggestion) </li>
+<li> Two separate buttons to go back in one click to either home page or camera page (usability testing suggestion) </li>
+</ul>
+<br> <br>
 
 ## Vehicle Information
 [[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/vehicle_info.png|alt=vehicle_info]]
 <br>
 [Github Link](https://github.com/grantbarry29/The-Last-Group/blob/main/lab1/kotlinChatter/app/src/main/res/layout/final_screen.xml)
 <br>
+<ul>
+<li> </li>
+<li>  </li>
+<li>  </li>
+</ul>
+<br> <br>
 
