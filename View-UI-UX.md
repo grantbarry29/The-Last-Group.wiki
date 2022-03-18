@@ -1,7 +1,7 @@
 ## UI/UX Overview
 [[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/UI_flow.png|alt=UI_flow]]
 <br>
-[Github Link](https://github.com/grantbarry29/The-Last-Group/blob/main/lab1/kotlinChatter/app/src/main/res/layout/car_list.xml)
+[Github Link](https://github.com/grantbarry29/The-Last-Group/blob/main/lab1/kotlinChatter/app/src/main/res/layout)
 <br> <br> <br>
 
 ## Home Screen
