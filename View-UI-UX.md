@@ -5,8 +5,8 @@
 <br> <br> <br>
 
 ## Home Screen
-[[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/homeScreen1.png|alt=home_screen1]]
-[[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/homeScreen2.png|alt=home_screen2]]
+[[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/home1.png|alt=home_screen1]]
+[[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/home2.png|alt=home_screen2]]
 <br>
 [Github Link](https://github.com/grantbarry29/The-Last-Group/blob/main/lab1/kotlinChatter/app/src/main/res/layout/home_screen.xml)
 <br>
