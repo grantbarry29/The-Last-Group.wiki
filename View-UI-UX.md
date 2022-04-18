@@ -4,7 +4,7 @@
 [Github Link](https://github.com/grantbarry29/The-Last-Group/blob/main/lab1/kotlinChatter/app/src/main/res/layout)
 <br> <br> <br>
 
-## Home Screen
+## Home
 [[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/home1.png|alt=home_screen1]]
 [[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/home2.png|alt=home_screen2]]
 <br>
@@ -18,7 +18,8 @@
 <br> <br>
 
 ## Suggestions
-[[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/car_list.PNG|alt=suggestions]]
+[[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/suggest1.png|alt=suggest_screen1]]
+[[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/suggest2.png|alt=suggest_screen2]]
 <br>
 [Github Link](https://github.com/grantbarry29/The-Last-Group/blob/main/lab1/kotlinChatter/app/src/main/res/layout/car_list.xml)
 <br>
@@ -30,7 +31,7 @@
 <br> <br>
 
 ## Vehicle Information
-[[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/vehicle_info.png|alt=vehicle_info]]
+[[https://github.com/grantbarry29/The-Last-Group/blob/main/wiki_images/description.png|alt=description_screen]]
 <br>
 [Github Link](https://github.com/grantbarry29/The-Last-Group/blob/main/lab1/kotlinChatter/app/src/main/res/layout/final_screen.xml)
 <br>
