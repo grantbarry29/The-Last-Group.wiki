@@ -5,8 +5,7 @@
 ## Server Deployment
 
 ## Third Party Dependencies
-[Tensorflow](https://tensorflow.org/)
-<ul> [Tensorflow](https://www.tensorflow.org) </ul>
-<ul>[Django](https://www.djangoproject.com)</ul>
-<ul>[Scikit-learn](https://scikit-learn.org/stable)</ul>
-<ul>[Numpy](https://numpy.org)</ul>
+[Tensorflow](https://www.tensorflow.org) <br>
+[Django](https://www.djangoproject.com) <br>
+[Scikit-learn](https://scikit-learn.org/stable) <br>
+[Numpy](https://numpy.org) <br>
