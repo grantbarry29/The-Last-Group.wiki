@@ -9,9 +9,11 @@ The Car-Recognition algorithm quickly classifies an image into one of 196 possib
 
 ## Image Recognition
 Input: image of car  
-Output: array of car info and its success status
+Output: arrays containing the classification of a car with probability, an image associated with the classification, and a price estimate.
 
 Example search:
+
+TODO: fix
 
 `POST /whatcaristhat?key=<CarsXE_API_Key>  HTTP/1.1`  
 `Host: http://api.carsxe.com`  
@@ -42,11 +44,3 @@ Example return:
     ]
 }
 ```  
-
-
-## Average market value 
-Input: VIN number and (optional) data format  
-Output: JSON of various price info including retail price
-
-Example search:
-`Get http://api.carsxe.com/marketvalue?key=<CarsXE_API_Key>&vin=1FT8X3BT0BEA61538&format=json`  
