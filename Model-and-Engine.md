@@ -17,4 +17,4 @@
 <p>The Pricing DB is another internally implemented DB based off of downloaded vehicle data that returns a range of potential prices for vehicles given a specific make, model, and year range of the vehicle. The returned range can be quite large given the varying prices of used vehicles. </p>
 
 ### Stanford Vehicle Identification
-<p>The image recognition software was part of a [Stanford research experiment]("https://github.com/foamliu/Car-Recognition") into image recogniton. This uses 196 classes of cars and [16,185 test images](https://ai.stanford.edu/~jkrause/cars/car_dataset.html) to train a convolutional neural network with the resnet152 architecture. Tensorflow and openCV are used for parallel computation.</p>
+<p>The image recognition software was part of a <a href="https://github.com/foamliu/Car-Recognition">Stanford research experiment</a> into image recogniton. This uses 196 classes of cars and [16,185 test images](https://ai.stanford.edu/~jkrause/cars/car_dataset.html) to train a convolutional neural network with the resnet152 architecture. Tensorflow and openCV are used for parallel computation.</p>
