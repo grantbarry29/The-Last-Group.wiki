@@ -33,10 +33,6 @@ The suggestion page has two states. Initially when the suggestion page is first 
 <br>
 [Activity Code](https://github.com/grantbarry29/The-Last-Group/blob/main/kotlinCars/kotlinCars/app/src/main/java/edu/umich/jakoba/kotlinChatter/DescriptionActivity.kt)
 <br>
-<ul>
-<li> Two separate buttons to go back in one click to either home page or camera page (usability testing suggestion) </li>
-<li> Vehicle name and image included to compare with previously taken image </li>
-<li> Vehicle information presented clearly under the image of the selected vehicle </li>
-</ul>
+The user has now reached the final state of the application where they can inspect basic information about their selected vehicle. The description page is populated with the same image from the suggestions page as well as the few most important pieces of information about the car. First, we have the probability which states how confident the backend machine learning algorithm is that the match is correct. Next we have the name and year of the vehicle suggestion laid out clearly in the middle for visual significance. After this we can see the estimated price of the vehicle. Due to the nature of the application and the varying prices of used vehicles, we present a range of possible prices for this vehicle. This will give the user a better understanding of the market for the vehicle as opposed to a specific instance of the vehicle's cost. The user can now use the back button to return to the suggestion page or the retake picture button to return to the home page.
 <br> <br>
 
