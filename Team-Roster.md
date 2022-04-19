@@ -1,5 +1,5 @@
 ## Jakob Adel
-Jakob created the car suggestion screen and worked on the UI flow 
+Jakob created the car suggestion screen and worked on the UI flow.  Gathered pricing information and added it into the back end API.
 ## Grant Barry
 Grant worked primarily on the front-end and user interface of the application. Grant created the layout of the home screen. Grant helped to ensure that the UI flow of the app is consistent and does not break. Furthermore, Grant was in charge of making the API calls from the front end and inserting the relevant data into their respective pages. 
 ## Patrick Parfrey
