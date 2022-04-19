@@ -14,4 +14,4 @@
 <p>The Pricing DB is another internally implemented DB based off of downloaded vehicle data that returns a range of potential prices for vehicles given a specific make, model, and year range of the vehicle. The returned range can be quite large given the varying prices of used vehicles. </p>
 
 ### Stanford Vehicle Identification
-<p>Tensorflow convolutional neural networks will be used for two purposes. First, a neural network will be used with google image datasets to help find the shape of a vehicle within a given picture. Second, another neural network will be used with specific vehicle names, years, and descriptions in order to predict what model of vehicle is within a given picture. </p>
+<p> </p>
