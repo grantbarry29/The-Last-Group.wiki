@@ -13,12 +13,10 @@ Output: arrays containing the classification of a car with probability, an image
 
 Example search:
 
-TODO: fix
-
-`POST /whatcaristhat?key=<CarsXE_API_Key>  HTTP/1.1`  
-`Host: http://api.carsxe.com`  
-`Content-Type: text/plain`  
-`https://upload.wikimedia.org/wikipedia/commons/4/44/2019_Acura_RDX_A-Spec_front_red_4.2.18.jpg`  
+`POST "https://18.218.44.128/postcars"  HTTP/1.1`  
+`Host: https://18.218.44.128/`  
+`Content-Type: application/json`  
+`Body: SOME_IMAGE_URI`  
 
 Example return:
 
