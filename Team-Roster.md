@@ -5,4 +5,4 @@ Grant worked primarily on the front end and user interface of the application. G
 ## Patrick Parfrey
 Patrick created the car description screen and improved the theme and style of the app
 ## Kyle Scott
-Kyle worked on the back-end portion of the project which involved ...
+Kyle worked on the back-end portion of the project which involved finding and configuring the image recognition algorithm to run on a remote server. Kyle also then handled setting up the Gunicorn, Django, and Nginx instances in the same setup as a lap to expose an api endpoint that accepts an image as part of the post request and also returns a link to an image.
