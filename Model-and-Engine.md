@@ -11,7 +11,7 @@
 <p> </p>
 
 ### Vehicle Image DB
-<p>  </p>
+<p>The training data already contains an image for each class of cars. The data was parse to make it more efficiently retrievable as part of the api. The vehicle id is used to index which image to return.</p>
 
 ### Vehicle Pricing DB
 <p>The Pricing DB is another internally implemented DB based off of downloaded vehicle data that returns a range of potential prices for vehicles given a specific make, model, and year range of the vehicle. The returned range can be quite large given the varying prices of used vehicles. </p>
