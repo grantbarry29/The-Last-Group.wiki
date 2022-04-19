@@ -7,8 +7,6 @@
 ### Vehicle Info handler
 <p>Vehicle info handler makes calls given the vehicle id returned from convolutional neural network. The vehicle info handler will make calls to the Ebay API in order to retrieve vehicle price vehicle ID and to the Vehicle Specification DB to retrieve vehicle specs given a vehicle id. It will return this info back to the front end. </p>
 
-### Vehicle Image handler
-<p> </p>
 
 ### Vehicle Image DB
 <p>The training data already contains an image for each class of cars. The data was parse to make it more efficiently retrievable as part of the api. The vehicle id is used to index which image to return.</p>
