@@ -4,8 +4,8 @@
 ## Engine Architecture
 [[https://github.com/grantbarry29/The-Last-Group/blob/main/enginearch.png|alt=engine_architecture]]
 <br>
-### Vehicle Info handler
-<p>Vehicle info handler makes calls given the vehicle id returned from convolutional neural network. The vehicle info handler will make calls to the Ebay API in order to retrieve vehicle price vehicle ID and to the Vehicle Specification DB to retrieve vehicle specs given a vehicle id. It will return this info back to the front end. </p>
+### Vehicle Image handler
+<p> </p>
 
 
 ### Vehicle Image DB
