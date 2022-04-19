@@ -12,11 +12,7 @@
 <br>
 [Activity Code](https://github.com/grantbarry29/The-Last-Group/blob/main/kotlinCars/kotlinCars/app/src/main/java/edu/umich/jakoba/kotlinChatter/HomeActivity.kt)
 <br>
-<ul>
-<li> Home page for navigation to camera or camera roll </li>
-<li> App name large and visible </li>
-<li> Two large buttons so that it is easy to understand purpose of the page </li>
-</ul>
+The home page design has two states. When the user first opens the app they are presented with three large buttons and a wall of text explaining what to do next. Without this text wall, it could be unclear what the purpose of the app is at first use. We found that users often did not understand the purpose of the app when first opening it. The identify vehicle button is initially grey to show the user that it is not yet clickable. Once the user captures or uploads an image from their phone, the view is populated with their image. Once this happens, the identify vehicle button turns red to let the user know the app is ready to identify their vehicle. The user will now be moved to the suggestion page. 
 <br> <br>
 
 ## Suggestions
@@ -27,11 +23,7 @@
 <br>
 [Activity Code](https://github.com/grantbarry29/The-Last-Group/blob/main/kotlinCars/kotlinCars/app/src/main/java/edu/umich/jakoba/kotlinChatter/SuggestActivity.kt)
 <br>
-<ul>
-<li> Vehicle suggestions listed in order of predicted accuracy </li>
-<li> Picture that was taken shown above to help users with comparisons (usability testing suggestion) </li>
-<li> Two separate buttons to go back in one click to either home page or camera page (usability testing suggestion) </li>
-</ul>
+The suggestion page has two states. Initially when the suggestion page is first opened, an API call is made to the backend to find the suggestions for possible vehicle matches. Because it can take a few seconds for the machine learning algorithm to process the image, a loading circle is displayed in place of the suggestion list. Once the suggestions have been received from the backend, the loading circle is removed and suggestion list is displayed. As a suggestion of the usability testing, we've added back and retake buttons to this page to allow the user to go back and reset their image or go back without resetting their image. There is also a retry button to rerun the API call in hopes of returning a different set of images and to tell the backend that the suggestions were not what the user expected. The suggestion list displays results in order of predicted accuracy by the machine learning algorithm. The user can now scroll through their potential vehicle matches and tap on a suggestion to be moved to the description page.
 <br> <br>
 
 ## Vehicle Information
