@@ -1,16 +1,14 @@
-# CarsXE API 
-We will primarily be using CarsXE API to get our vehicle information. If it is not sufficient on its own, we may consult the eBay API.  
+# Car-Recognition
+We will using the open source code that was part of a Stanford research project at https://github.com/foamliu/Car-Recognition for our backend image processing. Using this algorithm we will be making our own api to do the exact task that we need.
 
-The CarsXE API helps lookup all kinds of information about vehicles, but the 3 main reason we will be using it are to:
+The Car-Recognition algorithm quickly classifies an image into one of 196 possible make and models. We need to use this algorithm and attach a few other data points in order to form our api. The 3 main reason we will be using it are to:
 * Use image recognition to find list of possible cars and their brands, models, and years
-* Find VIN number given license plate number and state
-* Find average market value of car given VIN number
-
-https://api.carsxe.com/docs  
+* Return an image attached to each likely car
+* Find average market value of each prediction
 
 
 ## Image Recognition
-Input: url or base64 string of image of car  
+Input: image of car  
 Output: array of car info and its success status
 
 Example search:
@@ -22,22 +20,26 @@ Example search:
 
 Example return:
 
-`{`  
-    `"results": [{`  
-        `"body_style": "SUV",`  
-        `"confidence": "0.99",`  
-        `"make": "Acura",`  
-        `"model": "RDX",`  
-        `"model_year": "2018"`   
-    `},`  
-    `{`  
-        `"body_style": "SUV",`  
-        `"confidence": "0.00",`  
-        `"make": "Acura",`  
-        `"model": "RDX",`  
-        `"model_year": "2015"`  
-    `},{...}]`  
-`}`  
+`{
+    "text": [
+        "Dodge Caravan Minivan 1997,  prob: 0.9999954700469971",
+        "Ford Mustang Convertible 2007,  prob: 3.4146469261031598e-06",
+        "GMC Acadia SUV 2012,  prob: 6.542855430780037e-07",
+        "Dodge Ram Pickup 3500 Quad Cab 2009,  prob: 1.2928757087138365e-07"
+    ],
+    "image": [
+        "https://18.218.44.128/media/0084.jpg",
+        "https://18.218.44.128/media/0106.jpg",
+        "https://18.218.44.128/media/0120.jpg",
+        "https://18.218.44.128/media/0086.jpg"
+    ],
+    "prices": [
+        "$533 - $926",
+        "$3,676 - $7,305",
+        "$9,991 - $19,990",
+        "$11,930 - $19,928"
+    ]
+}`  
 
 ## Finding VIN by License Plate
 Input: url or base64 string of image of license plate  
