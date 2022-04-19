@@ -20,7 +20,8 @@ Example search:
 
 Example return:
 
-`{
+```
+{
     "text": [
         "Dodge Caravan Minivan 1997,  prob: 0.9999954700469971",
         "Ford Mustang Convertible 2007,  prob: 3.4146469261031598e-06",
@@ -39,14 +40,8 @@ Example return:
         "$9,991 - $19,990",
         "$11,930 - $19,928"
     ]
-}`  
-
-## Finding VIN by License Plate
-Input: url or base64 string of image of license plate  
-Output: JSON of car info including VIN number
-
-Example search:
-`Get http://api.carsxe.com/platedecoder?key=<CarsXE_API_Key>&plate=36619HT&state=MD&format=json`  
+}
+```  
 
 
 ## Average market value 
