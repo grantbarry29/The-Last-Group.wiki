@@ -7,6 +7,6 @@ Besides installing and configuring the packages described in labs 0 and 1, we ne
 
 ## Third Party Dependencies
 [Tensorflow](https://www.tensorflow.org) <br>
-[Django](https://www.djangoproject.com) <br>
+[SciPy](https://scipy.org) <br>
 [Scikit-learn](https://scikit-learn.org/stable) <br>
-[Numpy](https://numpy.org) <br>
+[OpenCV](https://opencv.org) <br>
