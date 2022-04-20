@@ -4,7 +4,7 @@
 ## Engine Architecture
 [[https://github.com/grantbarry29/The-Last-Group/blob/main/enginearch.png|alt=engine_architecture]]
 <br>
-### Vehicle Image handler
+### Vehicle Image Handler
 <p>The Vehicle Image handler maintains state on the frontend about the user's vehicle image and the returned vehicle image from the Stanford Vehicle Identification. It receives an image taken or selected from the user's phone and then sends the image via POST request to the Vehicle Identification. It then forwards the returned vehicle to main to retrieve our internal image of the vehicle. </p>
 
 
